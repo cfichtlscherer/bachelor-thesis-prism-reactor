@@ -1,5 +1,4 @@
 # Bachelor's Thesis: Dose Rate Calculations for the PRISM Reactor
-## Reactor Simulations with MCNP and Vesta
 
 **Author:** Christopher Fichtlscherer  
 **Institution:** TU Darmstadt  
